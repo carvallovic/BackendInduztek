@@ -4,19 +4,17 @@ API REST para los modelos Android `Usuario`, `Equipo` y `Medicion`.
 
 ## Ejecutar
 1. Tener MySQL corriendo en `localhost:3306` (la BD `app_database` se crea sola).
-2. Configurar las credenciales mediante variables de entorno:
+2. Ejecutar:
    ```powershell
-   $env:DB_USER = "root"
-   $env:DB_PASSWORD = "admin"
    .\mvnw.cmd spring-boot:run
+
+Para levantar backend online
+3.  ngrok http 8080     
    ```
-   En Linux/macOS:
-   ```bash
-   export DB_USER=root
-   export DB_PASSWORD='su-contraseña'
-   ./mvnw spring-boot:run
-   ```
-   Las variables también pueden enviarse como argumentos: `--spring.datasource.username=root --spring.datasource.password=su-contraseña`.
+   Por defecto, la aplicación se conecta a MySQL como `root` con contraseña `admin`. Si tus credenciales son distintas, puedes sobrescribirlas con `DB_USER` y `DB_PASSWORD`.
+   Para eliminar la BD 
+   --DROP DATABASE IF EXISTS app_database;
+
 
 Desde el emulador Android, la URL base es `http://10.0.2.2:8080/`.
 
