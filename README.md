@@ -16,7 +16,7 @@ Para levantar backend online
    --DROP DATABASE IF EXISTS app_database;
 
 
-Desde el emulador Android, la URL base es `http://10.0.2.2:8080/`.
+Ahora para llegar al backend es esta URL  https://nanometer-laborer-surrender.ngrok-free.dev
 
 ## Endpoints
 | Método | Ruta | Descripción |
